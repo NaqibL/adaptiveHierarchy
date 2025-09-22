@@ -1,0 +1,14 @@
+bigframes>=1.16
+packaging==24.1
+
+google-cloud-bigquery
+google-cloud-storage
+google-cloud-aiplatform
+google-api-core
+
+pandas
+numpy
+pyarrow
+
+tqdm
+python-dotenv
